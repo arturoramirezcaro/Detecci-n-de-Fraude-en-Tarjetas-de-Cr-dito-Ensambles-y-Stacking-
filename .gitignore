@@ -1,0 +1,49 @@
+# ==========================================
+# Datasets pesados de Kaggle (no versionar)
+# ==========================================
+data/**/*.csv
+data/**/*.zip
+data/**/*.parquet
+!data/**/.gitkeep
+
+# ==========================================
+# Python / Bytecode / Entornos virtuales
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# ==========================================
+# Jupyter Notebook & IDEs
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.vscode/
+.idea/
+
+# ==========================================
+# Testing & Linting
+# ==========================================
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Sistema Operativo
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Opcional: descomentar si prefieres no publicar los PDFs académicos originales en GitHub
+# docs/*.pdf
